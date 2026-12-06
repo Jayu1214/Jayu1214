@@ -7,11 +7,11 @@
     <img src="https://img.shields.io/badge/●_●_●-JAY--OS_v2026-1E1B4B?style=for-the-badge&labelColor=F43F5E" alt="OS Bar" />
     <img src="https://img.shields.io/badge/STATUS-ONLINE-10B981?style=for-the-badge&logo=statuspage&logoColor=white" alt="Online" />
     <img src="https://img.shields.io/badge/CAMPUS-SIT_PUNE-6366F1?style=for-the-badge&logo=academia&logoColor=white" alt="SIT Pune" />
-    <img src="https://komarev.com/ghpvc/?username=Jayu1214&label=VISITORS&color=EC4899&style=for-the-badge" alt="Visitors" />
+    <img src="https://img.shields.io/github/followers/Jayu1214?label=FOLLOWERS&color=EC4899&style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
   </p>
 
   <a href="https://github.com/Jayu1214">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=65&lines=Hi+%F0%9F%91%8B%2C+I'm+Jay+Trivedi;Front-End+%26+Full-Stack+Developer;Cybersecurity+%26+Networking+Enthusiast;Confusion+is+Part+of+Programming+%E2%9A%A1" alt="Jay Trivedi Hero" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2800&pause=900&color=0284C7&center=true&vCenter=true&width=780&height=65&lines=Hi+%F0%9F%91%8B%2C+I'm+Jay+Trivedi;Front-End+%26+Full-Stack+Developer;Cybersecurity+%26+Networking+Enthusiast;Confusion+is+Part+of+Programming+%E2%9A%A1" alt="Jay Trivedi Hero" />
   </a>
 
   <p>
