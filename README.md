@@ -1,32 +1,28 @@
 <!-- ======================================================================= -->
-<!--                     JAY-OS // TOP STATUS BAR & HERO                     -->
+<!--                         MINIMALIST LUXURY HERO                          -->
 <!-- ======================================================================= -->
 <div align="center">
 
-  <p>
-    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)●_●_●-JAY--OS_v2026-1E1B4B?style=for-the-badge&labelColor=F43F5E" alt="OS Bar" />
-    <img src="[https://img.shields.io/badge/STATUS-ONLINE-10B981?style=for-the-badge&logo=statuspage&logoColor=white](https://img.shields.io/badge/STATUS-ONLINE-10B981?style=for-the-badge&logo=statuspage&logoColor=white)" alt="Online" />
-    <img src="[https://img.shields.io/badge/CAMPUS-SIT_PUNE-6366F1?style=for-the-badge&logo=academia&logoColor=white](https://img.shields.io/badge/CAMPUS-SIT_PUNE-6366F1?style=for-the-badge&logo=academia&logoColor=white)" alt="SIT Pune" />
-    <img src="[https://img.shields.io/github/followers/Jayu1214?label=FOLLOWERS&color=EC4899&style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/github/followers/Jayu1214?label=FOLLOWERS&color=EC4899&style=for-the-badge&logo=github&logoColor=white)" alt="Followers" />
-  </p>
+  <h1>Hey, I'm Jay Trivedi ✨</h1>
 
-  <a href="[https://github.com/Jayu1214](https://github.com/Jayu1214)">
-    <img src="[https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2800&pause=900&color=0284C7&center=true&vCenter=true&width=780&height=65&lines=Hi+%F0%9F%91%8B%2C+I'm+Jay+Trivedi;Front-End+%26+Full-Stack+Developer;Cybersecurity+%26+Networking+Enthusiast;Confusion+is+Part+of+Programming+%E2%9A%A1](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2800&pause=900&color=0284C7&center=true&vCenter=true&width=780&height=65&lines=Hi+%F0%9F%91%8B%2C+I'm+Jay+Trivedi;Front-End+%26+Full-Stack+Developer;Cybersecurity+%26+Networking+Enthusiast;Confusion+is+Part+of+Programming+%E2%9A%A1)" alt="Jay Trivedi Hero" />
+  <a href="https://github.com/Jayu1214">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=760&height=55&lines=Front-End+%26+Full-Stack+Creator+%F0%9F%8E%A8;Cybersecurity+%26+Networking+Explorer+%F0%9F%9B%A1%EF%B8%8F;Computer+Science+%40+SIT+Pune+%F0%9F%8E%93;Confusion+is+Part+of+Programming+%E2%9A%A1" alt="Jay Trivedi" />
   </a>
 
   <p>
-    <a href="[https://www.linkedin.com/in/jay-trivedi-work/](https://www.linkedin.com/in/jay-trivedi-work/)" target="_blank">
-      <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn" />
+    <a href="https://www.linkedin.com/in/jay-trivedi-work/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="[https://x.com/JayTrivedi52536](https://x.com/JayTrivedi52536)" target="_blank">
-      <img src="[https://img.shields.io/badge/X_(Twitter)-0EA5E9?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X_(Twitter)-0EA5E9?style=for-the-badge&logo=x&logoColor=white)" alt="X" />
+    <a href="https://x.com/JayTrivedi52536" target="_blank">
+      <img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" />
     </a>
-    <a href="[https://www.instagram.com/jay.triveedi/](https://www.instagram.com/jay.triveedi/)" target="_blank">
-      <img src="[https://img.shields.io/badge/Instagram-E11D48?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E11D48?style=for-the-badge&logo=instagram&logoColor=white)" alt="Instagram" />
+    <a href="https://www.instagram.com/jay.triveedi/" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E11D48?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <a href="[https://github.com/Jayu1214?tab=repositories](https://github.com/Jayu1214?tab=repositories)" target="_blank">
-      <img src="[https://img.shields.io/badge/Explore_Repos-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Repos-8B5CF6?style=for-the-badge&logo=github&logoColor=white)" alt="Repositories" />
+    <a href="https://github.com/Jayu1214?tab=repositories" target="_blank">
+      <img src="https://img.shields.io/badge/Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
     </a>
+    <img src="https://img.shields.io/github/followers/Jayu1214?label=Followers&color=10B981&style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
   </p>
 
 </div>
@@ -34,171 +30,232 @@
 ---
 
 <!-- ======================================================================= -->
-<!--                       WINDOW 01 // IDENTITY SCRIPT                      -->
+<!--                       THE 10-SECOND VIBE SCRIPT                         -->
 <!-- ======================================================================= -->
-### 🖥️ `01 // jay.config.ts`
+### ⚡ `jay.js` — *No fluff, just the source code*
 
-```ts
-// ✨ Welcome to JAY-OS — Powered by curiosity, clean design & controlled chaos
+```javascript
+const jay = {
+  vibe: "Modern UI • Clean Architecture • Cyber Curiosity",
+  campus: "Symbiosis Institute of Technology 🎓",
+  motto: "Confusion is part of Programming 🤯⚡",
 
-const JayTrivedi = {
-  role: ["Front-End Developer 🎨", "Full-Stack Builder ⚡", "Cybersecurity Enthusiast 🛡️"],
-  education: "B.Tech Computer Science @ Symbiosis Institute of Technology 🎓",
-  coreStack: ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "MongoDB", "Networking"],
-  philosophy: "Confusion is part of Programming — it just means you're leveling up. 🤯",
-
-  executeDailyRoutine() {
-    while (coding) {
-      craftSleekUserInterfaces();
-      exploreNetworksAndSecurity();
-      turnLateNightBugsIntoFeatures();
-    }
-  }
+  craft: () => ["Sleek Web Apps", "Network Security", "Late-Night Experiments"]
 };
 
-export default JayTrivedi;
+export default jay;
 ```
 
 <br />
 
 <!-- ======================================================================= -->
-<!--               WINDOW 02 // INTERACTIVE BRAIN PIPELINE (ZOOMABLE)        -->
+<!--                    INTERACTIVE MYSTERY LOOT CRATES                      -->
 <!-- ======================================================================= -->
-### 🧠 `02 // Interactive Neural Flow` *(Pan & Zoom Enabled)*
+### 🎁 Mystery Loot Crates *(Click any crate to unlock)*
 
-```mermaid
-graph LR
-    A["Confusion - The Spark"] --> B{"Jay's Brain at SIT Pune"}
-    B --> C["Front-End: React, Next.js, Tailwind"]
-    B --> D["Full-Stack: JS, Node, MongoDB, Python"]
-    B --> E["Cyber and Net: Linux, Docker, AWS"]
-    C --> F["Sleek and Secure Creations"]
-    D --> F
-    E --> F
+<details>
+<summary><b>🟣 CRATE 01 — Who is behind the screen?</b></summary>
+<br />
 
-    style A fill:#F43F5E,stroke:#FFE4E6,stroke-width:2px,color:#FFFFFF
-    style B fill:#6366F1,stroke:#E0E7FF,stroke-width:3px,color:#FFFFFF
-    style C fill:#EC4899,stroke:#FCE7F3,stroke-width:2px,color:#FFFFFF
-    style D fill:#10B981,stroke:#D1FAE5,stroke-width:2px,color:#FFFFFF
-    style E fill:#0EA5E9,stroke:#E0F2FE,stroke-width:2px,color:#FFFFFF
-    style F fill:#F59E0B,stroke:#FEF3C7,stroke-width:2px,color:#FFFFFF
-```
+> 🎨 **Front-End & Full-Stack Builder** crafting fast, modern interfaces with **React, Next.js & Node.js**  
+> 🛡️ **Cybersecurity Enthusiast** fascinated by how networks break, defend, and scale  
+> ⚡ **Rule #1:** If it looks boring, redesign it.
+
+</details>
+
+<details>
+<summary><b>🟢 CRATE 02 — Featured Live Portals</b></summary>
+<br />
+
+<p>
+  <a href="https://finvest-ai-two.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_LAUNCH_FINVEST_AI-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Finvest AI" />
+  </a>
+  <a href="https://github.com/Jayu1214?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_EXPLORE_ALL_BUILDS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="All Builds" />
+  </a>
+</p>
+
+</details>
+
+<details>
+<summary><b>🟡 CRATE 03 — Secret Developer Fortune</b></summary>
+<br />
+
+> 🔮 **Your Fortune:** *"The bug you've been staring at for 3 hours is a missing semicolon on line 42."*  
+> 🎟️ **Unlocked VIP Code:** `JAY-VIP-2026`
+
+</details>
 
 <br />
 
 <!-- ======================================================================= -->
-<!--          WINDOW 03 // PLAYABLE MINI-GAME: CYBER-BREACH RPG              -->
+<!--                    PLAYABLE GAME 1: DEV SLOT MACHINE                    -->
 <!-- ======================================================================= -->
-### 🕹️ `03 // Playable Game: CYBER-BREACH` *(Hack Jay's Mainframe)*
-
-> **Mission:** Bypass **Stage 01** and **Stage 02** below to unlock root access to `JAY-OS` and stamp your name on Jay's GitHub wall!
-
-#### 🔒 Stage 01 — Perimeter Firewall *(Pick an exploit)*
+### 🎰 Dev Slot Machine *(Pull a lever & test your deploy luck!)*
 
 <details>
-<summary>🔸 <b>Option A:</b> Brute-force Port 22 with 10,000 random passwords</summary>
-
+<summary><b>🕹️ PULL LEVER 01 — Midnight Commit</b></summary>
 <br />
 
-> 🚨 **ALARM TRIGGERED!** Jay's intrusion detection system blocked your IP in 0.02 seconds. *Close this and try another option!*
+<p>
+  <img src="https://img.shields.io/badge/🐛_SYNTAX_ERROR-EF4444?style=for-the-badge" alt="Bug" />
+  <img src="https://img.shields.io/badge/🔥_SERVER_ON_FIRE-F97316?style=for-the-badge" alt="Fire" />
+  <img src="https://img.shields.io/badge/😭_404_SLEEP-DC2626?style=for-the-badge" alt="Sleep" />
+</p>
+
+> 💥 **OOF!** Production crashed at 2:59 AM. Close this lever and spin again!
 
 </details>
 
 <details>
-<summary>🔸 <b>Option B:</b> Inspect network packets &amp; spoof an encrypted handshake</summary>
-
+<summary><b>🕹️ PULL LEVER 02 — Friday Production Push</b></summary>
 <br />
 
-> ✅ **FIREWALL BYPASSED!** Smooth move—you slipped past the perimeter!  
-> 🔑 **Passkey Unlocked:** `0xJAY2026` — *Proceed to Stage 02 below!*
+<p>
+  <img src="https://img.shields.io/badge/⚡_CLEAN_CODE-7C3AED?style=for-the-badge" alt="Clean Code" />
+  <img src="https://img.shields.io/badge/🚀_ZERO_BUGS-10B981?style=for-the-badge" alt="Zero Bugs" />
+  <img src="https://img.shields.io/badge/👑_100%25_DEPLOY-F59E0B?style=for-the-badge" alt="Deploy" />
+</p>
 
-</details>
-
-<details>
-<summary>🔸 <b>Option C:</b> Unplug the router and hope nobody notices</summary>
-
-<br />
-
-> 💀 **CONNECTION LOST!** You disconnected yourself from the server. *Close this and try again!*
-
-</details>
-
-#### 🔓 Stage 02 — The Kernel Riddle *(Solve to claim Root Access)*
-
-> *"I have keys that open no locks, space with no room, and you can enter me—yet never go outside. What am I?"*
-
-<details>
-<summary>🔹 <b>Answer 1:</b> A Docker Container</summary>
-
-<br />
-
-> ❌ **ACCESS DENIED:** Containers isolate apps, not keys! Try another answer.
-
-</details>
-
-<details>
-<summary>🔹 <b>Answer 2:</b> A Keyboard</summary>
-
-<br />
-
-> 🏆 **ROOT ACCESS GRANTED! YOU BEAT CYBER-BREACH!**  
-> You cracked `JAY-OS`! Click the badge below to post your victory onto Jay's GitHub wall:
->
-> <a href="[https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%8F%86+I+Hacked+JAY-OS+Mainframe!&body=Hey+Jay!+I+bypassed+both+security+layers+in+your+README+game.+Awesome+profile!+%F0%9F%9A%80](https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%8F%86+I+Hacked+JAY-OS+Mainframe!&body=Hey+Jay!+I+bypassed+both+security+layers+in+your+README+game.+Awesome+profile!+%F0%9F%9A%80)" target="_blank">
->   <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🏆_CLAIM_VICTORY_BADGE-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Claim Victory" />
+> 🎉 **JACKPOT!!** First-try Friday deploy with zero bugs!  
+> <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%8E%B0+I+Hit+the+JACKPOT+on+Jay's+Profile!&body=Hey+Jay!+I+pulled+the+lucky+lever+on+your+GitHub+Slot+Machine!+%F0%9F%9A%80" target="_blank">
+>   <img src="https://img.shields.io/badge/🏆_CLAIM_JACKPOT_TROPHY-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Claim Jackpot" />
 > </a>
 
 </details>
 
 <details>
-<summary>🔹 <b>Answer 3:</b> An Infinite While-Loop</summary>
-
+<summary><b>🕹️ PULL LEVER 03 — Packet Sniffer Mode</b></summary>
 <br />
 
-> ❌ **SYSTEM OVERHEAT:** Careful, you almost crashed the CPU! Try another answer.
+<p>
+  <img src="https://img.shields.io/badge/🛡️_FIREWALL_BLOCK-2563EB?style=for-the-badge" alt="Firewall" />
+  <img src="https://img.shields.io/badge/👾_PACKET_DROPPED-6366F1?style=for-the-badge" alt="Packet" />
+  <img src="https://img.shields.io/badge/🔒_ACCESS_DENIED-E11D48?style=for-the-badge" alt="Denied" />
+</p>
+
+> 🛡️ **BLOCKED!** Jay's firewall caught your packets. Try another lever!
 
 </details>
 
 <br />
 
 <!-- ======================================================================= -->
-<!--                   WINDOW 04 // ARCADE & VISUAL DISPLAY                  -->
+<!--                   PLAYABLE GAME 2: CYBER MINESWEEPER                    -->
 <!-- ======================================================================= -->
-### 🐍 `04 // Arcade Snake & Tech Arsenal`
+### 💣 Cyber Minesweeper *(Find the hidden `💎 ROOT KEY` among the 9 tiles!)*
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 01</b></summary>
+        <br />💥 <b>BOOM!</b> Infinite loop trap!
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 02</b></summary>
+        <br />🕸️ <b>EMPTY!</b> Just cached cookies here.
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 03</b></summary>
+        <br />🚨 <b>TRAP!</b> Port 443 locked.
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 04</b></summary>
+        <br />☕ <b>COFFEE!</b> +10 energy, keep hunting!
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 05</b></summary>
+        <br />
+        💎 <b>YOU FOUND THE ROOT KEY!</b><br /><br />
+        <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%92%8E+I+Found+the+Hidden+Root+Key!&body=Hey+Jay!+I+beat+Cyber+Minesweeper+on+your+GitHub+profile!+%F0%9F%94%A5" target="_blank">
+          <img src="https://img.shields.io/badge/🏆_SIGN_HALL_OF_FAME-10B981?style=for-the-badge" alt="Hall of Fame" />
+        </a>
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 06</b></summary>
+        <br />👾 <b>GLITCH!</b> Matrix rebooting...
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 07</b></summary>
+        <br />🔒 <b>ENCRYPTED!</b> Wrong key!
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 08</b></summary>
+        <br />💥 <b>BOOM!</b> Merge conflict exploded!
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary><b>🔐 Tile 09</b></summary>
+        <br />🛸 <b>404!</b> Nothing to see here.
+      </details>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- ======================================================================= -->
+<!--                       ARCADE SNAKE & TECH PALETTE                       -->
+<!-- ======================================================================= -->
+### 🐍 Arcade & Playground
 
 <div align="center">
-  <img src="[https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7)" alt="Contribution Snake" />
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" alt="Contribution Snake" />
 
   <br /><br />
 
-  <a href="[https://skillicons.dev](https://skillicons.dev)">
-    <img src="[https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,materialui,html,css,figma](https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,materialui,html,css,figma)" alt="Frontend & Languages" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,materialui,html,css,figma" alt="Frontend" />
   </a>
   <br />
-  <a href="[https://skillicons.dev](https://skillicons.dev)">
-    <img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,dynamodb,redis,firebase,py,java,cpp](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,dynamodb,redis,firebase,py,java,cpp)" alt="Backend & Databases" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,dynamodb,redis,firebase,py,java,cpp" alt="Backend" />
   </a>
   <br />
-  <a href="[https://skillicons.dev](https://skillicons.dev)">
-    <img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,bash,git,github,postman,vscode](https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,bash,git,github,postman,vscode)" alt="Cloud & DevOps" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,bash,git,github,postman,vscode" alt="Cloud and Tools" />
   </a>
 </div>
 
 <br />
 
-<!-- ======================================================================= -->
-<!--                   WINDOW 05 // INTERACTIVE VISITOR DOCK                 -->
-<!-- ======================================================================= -->
-### 💬 `05 // Interactive Visitor Dock` *(One-Click Actions)*
+---
 
+<!-- ======================================================================= -->
+<!--                        ONE-CLICK REACTION DOCK                          -->
+<!-- ======================================================================= -->
 <div align="center">
-  <a href="[https://github.com/Jayu1214/Jayu1214/issues/new?title=%E2%9A%94%EF%B8%8F+Code+Duel+%2F+Collab+Challenge!&body=Hey+Jay!+Let's+build+something+cool+or+talk+tech+%26+cybersecurity](https://github.com/Jayu1214/Jayu1214/issues/new?title=%E2%9A%94%EF%B8%8F+Code+Duel+%2F+Collab+Challenge!&body=Hey+Jay!+Let's+build+something+cool+or+talk+tech+%26+cybersecurity):" target="_blank">
-    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)⚔️_Challenge_to_Code_Duel-6366F1?style=for-the-badge" alt="Code Duel" />
+  <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%94%A5+Fire+GitHub+Profile!&body=Just+visited+your+profile+and+played+the+games!+Super+clean+%F0%9F%9A%80" target="_blank">
+    <img src="https://img.shields.io/badge/🔥_LIT_PROFILE-F43F5E?style=for-the-badge" alt="Lit Profile" />
   </a>
-  <a href="[https://github.com/Jayu1214/Jayu1214/issues/new?title=%E2%98%95+Dropping+a+Virtual+Coffee+for+Jay!&body=Loved+your+JAY-OS+GitHub+profile!+Keep+building+%F0%9F%94%A5](https://github.com/Jayu1214/Jayu1214/issues/new?title=%E2%98%95+Dropping+a+Virtual+Coffee+for+Jay!&body=Loved+your+JAY-OS+GitHub+profile!+Keep+building+%F0%9F%94%A5)" target="_blank">
-    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)☕_Send_Virtual_Coffee-EC4899?style=for-the-badge" alt="Virtual Coffee" />
+  <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%E2%9A%94%EF%B8%8F+Code+Duel+Challenge!&body=Hey+Jay!+Let's+collaborate+or+build+something+awesome:" target="_blank">
+    <img src="https://img.shields.io/badge/⚔️_CODE_DUEL-7C3AED?style=for-the-badge" alt="Code Duel" />
   </a>
-  <a href="[https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%92%A1+Crazy+Project+Idea+for+You&body=Here's+a+wild+idea+we+should+build](https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%92%A1+Crazy+Project+Idea+for+You&body=Here's+a+wild+idea+we+should+build):" target="_blank">
-    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)💡_Drop_a_Crazy_Idea-10B981?style=for-the-badge" alt="Crazy Idea" />
+  <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%E2%98%95+Virtual+Coffee+for+Jay!&body=Dropping+a+virtual+coffee+for+your+awesome+work!+%E2%98%95" target="_blank">
+    <img src="https://img.shields.io/badge/☕_SEND_COFFEE-F59E0B?style=for-the-badge" alt="Send Coffee" />
+  </a>
+  <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%92%A1+Crazy+Idea+for+You&body=Here's+a+cool+project+idea:" target="_blank">
+    <img src="https://img.shields.io/badge/💡_DROP_AN_IDEA-10B981?style=for-the-badge" alt="Drop an Idea" />
   </a>
 </div>
