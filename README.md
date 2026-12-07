@@ -25,6 +25,10 @@
     <img src="https://img.shields.io/github/followers/Jayu1214?label=Followers&color=10B981&style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
   </p>
 
+  <br />
+
+  <img height="200" src="https://i.imgflip.com/65efzo.gif" alt="Jay Coding Mode" />
+
 </div>
 
 ---
