@@ -25,10 +25,6 @@
     <img src="https://img.shields.io/github/followers/Jayu1214?label=Followers&color=10B981&style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
   </p>
 
-  <br />
-
-  <img height="200" src="https://i.imgflip.com/65efzo.gif" alt="Jay Coding Mode" />
-
 </div>
 
 ---
@@ -53,166 +49,27 @@ export default jay;
 <br />
 
 <!-- ======================================================================= -->
-<!--                    INTERACTIVE MYSTERY LOOT CRATES                      -->
+<!--                RETRO ARCADE ZONE // SNAKE & CHROME DINO                 -->
 <!-- ======================================================================= -->
-### 🎁 Mystery Loot Crates *(Click any crate to unlock)*
-
-<details>
-<summary><b>🟣 CRATE 01 — Who is behind the screen?</b></summary>
-<br />
-
-> 🎨 **Front-End & Full-Stack Builder** crafting fast, modern interfaces with **React, Next.js & Node.js**  
-> 🛡️ **Cybersecurity Enthusiast** fascinated by how networks break, defend, and scale  
-> ⚡ **Rule #1:** If it looks boring, redesign it.
-
-</details>
-
-<details>
-<summary><b>🟢 CRATE 02 — Featured Live Portals</b></summary>
-<br />
-
-<p>
-  <a href="https://finvest-ai-two.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_LAUNCH_FINVEST_AI-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Finvest AI" />
-  </a>
-  <a href="https://github.com/Jayu1214?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_EXPLORE_ALL_BUILDS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="All Builds" />
-  </a>
-</p>
-
-</details>
-
-<details>
-<summary><b>🟡 CRATE 03 — Secret Developer Fortune</b></summary>
-<br />
-
-> 🔮 **Your Fortune:** *"The bug you've been staring at for 3 hours is a missing semicolon on line 42."*  
-> 🎟️ **Unlocked VIP Code:** `JAY-VIP-2026`
-
-</details>
-
-<br />
-
-<!-- ======================================================================= -->
-<!--                    PLAYABLE GAME 1: DEV SLOT MACHINE                    -->
-<!-- ======================================================================= -->
-### 🎰 Dev Slot Machine *(Pull a lever & test your deploy luck!)*
-
-<details>
-<summary><b>🕹️ PULL LEVER 01 — Midnight Commit</b></summary>
-<br />
-
-<p>
-  <img src="https://img.shields.io/badge/🐛_SYNTAX_ERROR-EF4444?style=for-the-badge" alt="Bug" />
-  <img src="https://img.shields.io/badge/🔥_SERVER_ON_FIRE-F97316?style=for-the-badge" alt="Fire" />
-  <img src="https://img.shields.io/badge/😭_404_SLEEP-DC2626?style=for-the-badge" alt="Sleep" />
-</p>
-
-> 💥 **OOF!** Production crashed at 2:59 AM. Close this lever and spin again!
-
-</details>
-
-<details>
-<summary><b>🕹️ PULL LEVER 02 — Friday Production Push</b></summary>
-<br />
-
-<p>
-  <img src="https://img.shields.io/badge/⚡_CLEAN_CODE-7C3AED?style=for-the-badge" alt="Clean Code" />
-  <img src="https://img.shields.io/badge/🚀_ZERO_BUGS-10B981?style=for-the-badge" alt="Zero Bugs" />
-  <img src="https://img.shields.io/badge/👑_100%25_DEPLOY-F59E0B?style=for-the-badge" alt="Deploy" />
-</p>
-
-> 🎉 **JACKPOT!!** First-try Friday deploy with zero bugs!  
-> <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%8E%B0+I+Hit+the+JACKPOT+on+Jay's+Profile!&body=Hey+Jay!+I+pulled+the+lucky+lever+on+your+GitHub+Slot+Machine!+%F0%9F%9A%80" target="_blank">
->   <img src="https://img.shields.io/badge/🏆_CLAIM_JACKPOT_TROPHY-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Claim Jackpot" />
-> </a>
-
-</details>
-
-<details>
-<summary><b>🕹️ PULL LEVER 03 — Packet Sniffer Mode</b></summary>
-<br />
-
-<p>
-  <img src="https://img.shields.io/badge/🛡️_FIREWALL_BLOCK-2563EB?style=for-the-badge" alt="Firewall" />
-  <img src="https://img.shields.io/badge/👾_PACKET_DROPPED-6366F1?style=for-the-badge" alt="Packet" />
-  <img src="https://img.shields.io/badge/🔒_ACCESS_DENIED-E11D48?style=for-the-badge" alt="Denied" />
-</p>
-
-> 🛡️ **BLOCKED!** Jay's firewall caught your packets. Try another lever!
-
-</details>
-
-<br />
-
-<!-- ======================================================================= -->
-<!--                   PLAYABLE GAME 2: CYBER MINESWEEPER                    -->
-<!-- ======================================================================= -->
-### 💣 Cyber Minesweeper *(Find the hidden `💎 ROOT KEY` among the 9 tiles!)*
+### 🕹️ Retro Arcade Zone *(Take a Break & Play)*
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 01</b></summary>
-        <br />💥 <b>BOOM!</b> Infinite loop trap!
-      </details>
+    <td width="50%" align="center" valign="top">
+      <h4>🐍 Contribution Snake</h4>
+      <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" height="165" alt="Snake Game" />
+      <br /><br />
+      <a href="https://www.google.com/fbx?fbx=snake_arcade" target="_blank">
+        <img src="https://img.shields.io/badge/▶️_PLAY_SNAKE_GAME-10B981?style=for-the-badge&logo=google&logoColor=white" alt="Play Snake Game" />
+      </a>
     </td>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 02</b></summary>
-        <br />🕸️ <b>EMPTY!</b> Just cached cookies here.
-      </details>
-    </td>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 03</b></summary>
-        <br />🚨 <b>TRAP!</b> Port 443 locked.
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 04</b></summary>
-        <br />☕ <b>COFFEE!</b> +10 energy, keep hunting!
-      </details>
-    </td>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 05</b></summary>
-        <br />
-        💎 <b>YOU FOUND THE ROOT KEY!</b><br /><br />
-        <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%92%8E+I+Found+the+Hidden+Root+Key!&body=Hey+Jay!+I+beat+Cyber+Minesweeper+on+your+GitHub+profile!+%F0%9F%94%A5" target="_blank">
-          <img src="https://img.shields.io/badge/🏆_SIGN_HALL_OF_FAME-10B981?style=for-the-badge" alt="Hall of Fame" />
-        </a>
-      </details>
-    </td>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 06</b></summary>
-        <br />👾 <b>GLITCH!</b> Matrix rebooting...
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 07</b></summary>
-        <br />🔒 <b>ENCRYPTED!</b> Wrong key!
-      </details>
-    </td>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 08</b></summary>
-        <br />💥 <b>BOOM!</b> Merge conflict exploded!
-      </details>
-    </td>
-    <td width="33%" valign="top">
-      <details>
-        <summary><b>🔐 Tile 09</b></summary>
-        <br />🛸 <b>404!</b> Nothing to see here.
-      </details>
+    <td width="50%" align="center" valign="top">
+      <h4>🦖 Chrome Dino Runner</h4>
+      <img src="https://raw.githubusercontent.com/wayou/t-rex-runner/gh-pages/assets/screenshot.gif" height="165" alt="Chrome Dino Game" />
+      <br /><br />
+      <a href="https://wayou.github.io/t-rex-runner/" target="_blank">
+        <img src="https://img.shields.io/badge/▶️_PLAY_DINO_RUNNER-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Chrome Dino Game" />
+      </a>
     </td>
   </tr>
 </table>
@@ -220,15 +77,11 @@ export default jay;
 <br />
 
 <!-- ======================================================================= -->
-<!--                       ARCADE SNAKE & TECH PALETTE                       -->
+<!--                        FULL-COLOR TECH ARSENAL                          -->
 <!-- ======================================================================= -->
-### 🐍 Arcade & Playground
+### 🛠️ Tech Stack & Playground
 
 <div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" alt="Contribution Snake" />
-
-  <br /><br />
-
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind,materialui,html,css,figma" alt="Frontend" />
   </a>
@@ -250,7 +103,7 @@ export default jay;
 <!--                        ONE-CLICK REACTION DOCK                          -->
 <!-- ======================================================================= -->
 <div align="center">
-  <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%94%A5+Fire+GitHub+Profile!&body=Just+visited+your+profile+and+played+the+games!+Super+clean+%F0%9F%9A%80" target="_blank">
+  <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%F0%9F%94%A5+Fire+GitHub+Profile!&body=Just+visited+your+profile+and+played+the+arcade+games!+Super+clean+%F0%9F%9A%80" target="_blank">
     <img src="https://img.shields.io/badge/🔥_LIT_PROFILE-F43F5E?style=for-the-badge" alt="Lit Profile" />
   </a>
   <a href="https://github.com/Jayu1214/Jayu1214/issues/new?title=%E2%9A%94%EF%B8%8F+Code+Duel+Challenge!&body=Hey+Jay!+Let's+collaborate+or+build+something+awesome:" target="_blank">
